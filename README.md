@@ -3,6 +3,11 @@
 - Quelle: https://www.holding-graz.at/de/category/verkehrsmeldungen/
 
 
+## Update December 2026
+
+Does not work anymore because the website uses Cloudflare protection. A headless browsers might fix this.
+
+
 ## How to use
 
 Install `matrix-commander-rs` via `$ cargo install matrix-commander`, we will use this 
